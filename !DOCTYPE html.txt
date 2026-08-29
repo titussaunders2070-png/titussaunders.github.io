@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neon Arcade</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+        background:
+            radial-gradient(circle at top, #24105c 0%, #090018 45%, #020006 100%);
+    }
+
+    header {
+        text-align: center;
+        padding: 45px 20px 30px;
+    }
+
+    h1 {
+        margin: 0;
+        font-size: clamp(42px, 8vw, 80px);
+        color: #fff;
+        text-shadow:
+            0 0 5px #00ffff,
+            0 0 15px #00ffff,
+            0 0 35px #ff00ff;
+    }
+
+    .subtitle {
+        color: #bffcff;
+        font-size: 18px;
+        margin-top: 12px;
+    }
+
+    .search {
+        display: block;
+        width: min(600px, 90%);
+        margin: 25px auto 10px;
+        padding: 15px 20px;
+        border: 2px solid #00ffff;
+        border-radius: 30px;
+        outline: none;
+        background: rgba(0, 0, 0, 0.55);
+        color: white;
+        font-size: 16px;
+        box-shadow: 0 0 15px #00ffff;
+    }
+
+    .search::placeholder {
+        color: #9dd;
+    }
+
+    .games {
+        width: min(1100px, 92%);
+        margin: 35px auto 60px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 24px;
+    }
+
+    .game {
+        position: relative;
+        padding: 28px 20px;
+        min-height: 170px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+
+        background: rgba(10, 5, 30, 0.85);
+        border: 2px solid #ff00ff;
+        border-radius: 18px;
+
+        box-shadow:
+            0 0 8px #ff00ff,
+            inset 0 0 15px rgba(255, 0, 255, .15);
+
+        transition: .25s ease;
+    }
+
+    .game:hover {
+        transform: translateY(-8px) scale(1.02);
+        border-color: #00ffff;
+        box-shadow:
+            0 0 10px #00ffff,
+            0 0 30px #00ffff,
+            inset 0 0 20px rgba(0, 255, 255, .15);
+    }
+
+    .icon {
+        font-size: 45px;
+        margin-bottom: 12px;
+    }
+
+    .game h2 {
+        margin: 5px 0 18px;
+        color: #fff;
+        text-shadow: 0 0 10px #ff00ff;
+    }
+
+    .play {
+        display: inline-block;
+        padding: 10px 24px;
+        border-radius: 25px;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        background: linear-gradient(90deg, #ff00cc, #7000ff);
+        box-shadow: 0 0 12px #ff00cc;
+        transition: .2s;
+    }
+
+    .play:hover {
+        background: linear-gradient(90deg, #00ffff, #0066ff);
+        box-shadow: 0 0 15px #00ffff;
+    }
+
+    footer {
+        text-align: center;
+        padding: 25px;
+        color: #777;
+        font-size: 14px;
+    }
+
+    .hidden {
+        display: none;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>NEON ARCADE</h1>
+    <div class="subtitle">⚡ Pick a game and have fun ⚡</div>
+
+    <input
+        class="search"
+        id="search"
+        type="text"
+        placeholder="🔎 Search games..."
+    >
+</header>
+
+<main class="games" id="games">
+
+    <div class="game">
+        <div class="icon">🏃</div>
+        <h2>Speed Stars</h2>
+        <a class="play" href="http://speed-stars.bitbucket.io" target="_blank">PLAY</a>
+    </div>
+
+    <div class="game">
+        <div class="icon">🏈</div>
+        <h2>Retro Bowl</h2>
+        <a class="play" href="https://main--monumental-truffle-ed74f6.netlify.app/games/retrobowl/" target="_blank">PLAY</a>
+    </div>
+
+    <div class="game">
+        <div class="icon">🚗</div>
+        <h2>Crossy Road</h2>
+        <a class="play" href="https://main--monumental-truffle-ed74f6.netlify.app/games/crossyroad/" target="_blank">PLAY</a>
+    </div>
+
+    <div class="game">
+        <div class="icon">👻</div>
+        <h2>Backrooms</h2>
+        <a class="play" href="https://main--monumental-truffle-ed74f6.netlify.app/games/backrooms/" target="_blank">PLAY</a>
+    </div>
+
+    <div class="game">
+        <div class="icon">🚇</div>
+        <h2>Subway Surfers</h2>
+        <a class="play" href="https://main--monumental-truffle-ed74f6.netlify.app/games/subway-surfers-ny/" target="_blank">PLAY</a>
+    </div>
+
+    <div class="game">
+        <div class="icon">🏎️</div>
+        <h2>Drive Mad</h2>
+        <a class="play" href="https://main--monumental-truffle-ed74f6.netlify.app/games/drive-mad/" target="_blank">PLAY</a>
+    </div>
+
+    <div class="game">
+        <div class="icon">🟣</div>
+        <h2>OvO</h2>
+        <a class="play" href="https://main--monumental-truffle-ed74f6.netlify.app/games/ovo/" target="_blank">PLAY</a>
+    </div>
+
+    <div class="game">
+        <div class="icon">🏀</div>
+        <h2>Basketball Random</h2>
+        <a class="play" href="https://main--monumental-truffle-ed74f6.netlify.app/games/basket-random/" target="_blank">PLAY</a>
+    </div>
+
+    <div class="game">
+        <div class="icon">🏀</div>
+        <h2>Basket Bros</h2>
+        <a class="play" href="https://main--monumental-truffle-ed74f6.netlify.app/games/basketbros/" target="_blank">PLAY</a>
+    </div>
+
+</main>
+
+<footer>
+    Neon Arcade • Personal Game Portal
+</footer>
+
+<script>
+    const search = document.getElementById("search");
+    const games = document.querySelectorAll(".game");
+
+    search.addEventListener("input", function () {
+        const query = search.value.toLowerCase();
+
+        games.forEach(game => {
+            const name = game.querySelector("h2").textContent.toLowerCase();
+
+            if (name.includes(query)) {
+                game.classList.remove("hidden");
+            } else {
+                game.classList.add("hidden");
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
